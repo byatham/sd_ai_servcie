@@ -1,0 +1,5 @@
+
+
+to delete data from table and start from row1:
+
+TRUNCATE TABLE public.grievance_officer_vector RESTART IDENTITY;
